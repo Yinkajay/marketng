@@ -1,0 +1,13 @@
+{
+  "dataset_id": "electricsheepafrica/wfp-nigeria-food-prices",
+  "publisher": "Electric Sheep Africa on Hugging Face",
+  "upstream_source": "World Food Programme Price Database, as attributed by the dataset card",
+  "revision": "9956dd0716c4225723336bc68fcb7644d7306748",
+  "filename": "train.parquet",
+  "dataset_url": "https://huggingface.co/datasets/electricsheepafrica/wfp-nigeria-food-prices",
+  "snapshot_url": "https://huggingface.co/datasets/electricsheepafrica/wfp-nigeria-food-prices/tree/9956dd0716c4225723336bc68fcb7644d7306748",
+  "download_url": "https://huggingface.co/datasets/electricsheepafrica/wfp-nigeria-food-prices/resolve/9956dd0716c4225723336bc68fcb7644d7306748/train.parquet",
+  "local_path": "data/raw/train.parquet",
+  "size_bytes": 487487,
+  "sha256": "80ee777ada6c611d7b18a986571026dee003b61458c8c3d0e0868ee0157068c4"
+}

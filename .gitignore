@@ -1,0 +1,21 @@
+# Downloaded data stays local; its source and checksum are tracked separately.
+data/raw/
+
+# Python environment and generated files.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials and editor/runtime settings.
+.env
+.env.*
+!.env.example
+.aws/
+.agents/
+.codex/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
